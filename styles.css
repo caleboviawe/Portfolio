@@ -318,6 +318,11 @@ section {
   padding-bottom: 6px;
 }
 
+.exp-container-role + .exp-container-role {
+  margin-top: 1.75rem;
+  padding-top: 1.75rem;
+}
+
 .exp-item {
   display: flex;
   align-items: center;      
